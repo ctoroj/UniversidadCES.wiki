@@ -20,6 +20,16 @@
 
 ![es_notas](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/notasEstudiante.png)
 
+# Menú Docente
+
+## Perfil
+
+![doc_perfil](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/menuDocentePerfil.png)
+
+## Materias Asignadas
+
+![doc_materias](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/materiasAsignadasDoc.png)
+
 
 
 
