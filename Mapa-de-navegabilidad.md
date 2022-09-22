@@ -1,1 +1,1 @@
-![Mapa de navegabilidad](https://github.com/ctoroj/UniversidadCES/blob/main/logo-Universidad-CES.jpg)
+![Mapa de navegabilidad](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/mapa_navegabilidad.jpeg)
