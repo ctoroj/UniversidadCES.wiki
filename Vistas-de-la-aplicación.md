@@ -10,6 +10,16 @@
 
 ## Pestaña Actividades
 
-![es_perfil](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/menuEsrudiantePerfil.png)
+![es_actividades](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/pestanaActividades.png)
+
+## Asignaturas
+
+![es_asignaturas](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/asignaturasEstudiante.png)
+
+## Notas
+
+![es_notas](https://github.com/ctoroj/UniversidadCES/blob/main/Miscellaneous/notasEstudiante.png)
+
+
 
 
